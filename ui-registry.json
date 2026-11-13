@@ -246,6 +246,294 @@
       ],
       "import": "@alpha/ui",
       "status": "legacy"
+    },
+    {
+      "name": "NumberField",
+      "category": "forms",
+      "description": "Labelled numeric input with unit; reports a number, or null when cleared",
+      "keywords": [
+        "number",
+        "input",
+        "unit",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "TextField",
+      "category": "forms",
+      "description": "Labelled text input reporting its string value",
+      "keywords": [
+        "text",
+        "input",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "SelectField",
+      "category": "forms",
+      "description": "Labelled select from plain values or {value,label} options",
+      "keywords": [
+        "select",
+        "dropdown",
+        "options",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "ToggleField",
+      "category": "forms",
+      "description": "Labelled checkbox reporting a boolean",
+      "keywords": [
+        "checkbox",
+        "toggle",
+        "boolean",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "SliderField",
+      "category": "forms",
+      "description": "Labelled range slider with a live value readout",
+      "keywords": [
+        "slider",
+        "range",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "Vec3Field",
+      "category": "forms",
+      "description": "Three-component vector editor with per-axis spinbuttons",
+      "keywords": [
+        "vector",
+        "xyz",
+        "point",
+        "field",
+        "form"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/DesignFields.md",
+      "demo": "apps/demo/examples/DesignFields.jsx",
+      "test": "packages/ui/src/components/DesignFields.test.jsx"
+    },
+    {
+      "name": "LineChart",
+      "category": "charts",
+      "description": "Interactive SVG XY line chart with nice ticks, drag-zoom and sample inspection",
+      "keywords": [
+        "chart",
+        "line",
+        "plot",
+        "time series",
+        "sweep"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/LineChart.md",
+      "demo": "apps/demo/examples/LineChart.jsx",
+      "test": "packages/ui/src/components/LineChart.test.jsx"
+    },
+    {
+      "name": "PolarDiagram",
+      "category": "charts",
+      "description": "SVG polar plot (angle from up, radius outward) with invalid/marked points and picking",
+      "keywords": [
+        "chart",
+        "polar",
+        "speed polar",
+        "vpp",
+        "radar"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/PolarDiagram.md",
+      "demo": "apps/demo/examples/PolarDiagram.jsx",
+      "test": "packages/ui/src/components/PolarDiagram.test.jsx"
+    },
+    {
+      "name": "FoilCanvas",
+      "category": "foil",
+      "description": "Compact SVG aerofoil outline thumbnail with optional reference outline",
+      "keywords": [
+        "foil",
+        "airfoil",
+        "profile",
+        "thumbnail",
+        "section"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/FoilCanvas.md",
+      "demo": "apps/demo/examples/FoilCanvas.jsx",
+      "test": "packages/ui/src/components/FoilComponents.test.jsx"
+    },
+    {
+      "name": "FoilViewer",
+      "category": "foil",
+      "description": "Interactive aerofoil viewer with outline, control points, Cp, boundary layer and overlay layers",
+      "keywords": [
+        "foil",
+        "airfoil",
+        "profile",
+        "cp",
+        "boundary layer",
+        "spline"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/FoilViewer.md",
+      "demo": "apps/demo/examples/FoilViewer.jsx",
+      "test": "packages/ui/src/components/FoilComponents.test.jsx"
+    },
+    {
+      "name": "PolarSurface3D",
+      "category": "3d",
+      "description": "3D surface of a section polar over Reynolds number and angle of attack",
+      "keywords": [
+        "polar",
+        "foil",
+        "3d",
+        "reynolds",
+        "surface"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/PolarSurface3D.md",
+      "demo": "apps/demo/examples/PolarSurface3D.jsx",
+      "test": "packages/ui/src/components/FoilComponents.test.jsx"
+    },
+    {
+      "name": "FolderPickerModal",
+      "category": "general",
+      "description": "Modal folder picker over a FileBrowser tree for move/save-into flows",
+      "keywords": [
+        "folder",
+        "picker",
+        "move",
+        "file tree",
+        "modal"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/FolderPickerModal.md",
+      "demo": "apps/demo/examples/FolderPickerModal.jsx",
+      "test": "packages/ui/src/components/FolderPickerModal.test.jsx"
+    },
+    {
+      "name": "LabeledBox",
+      "category": "3d",
+      "description": "Translucent labelled box with crisp edges for r3f scenes",
+      "keywords": [
+        "box",
+        "region",
+        "label",
+        "three",
+        "3d"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/ThreeDecorations.md",
+      "demo": "apps/demo/examples/ThreeDecorations.jsx",
+      "test": "packages/ui/src/components/ThreeDecorations.test.jsx"
+    },
+    {
+      "name": "LabeledCylinder",
+      "category": "3d",
+      "description": "Translucent labelled cylinder with rim edges for r3f scenes",
+      "keywords": [
+        "cylinder",
+        "zone",
+        "label",
+        "three",
+        "3d"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/ThreeDecorations.md",
+      "demo": "apps/demo/examples/ThreeDecorations.jsx",
+      "test": "packages/ui/src/components/ThreeDecorations.test.jsx"
+    },
+    {
+      "name": "LabeledPoint",
+      "category": "3d",
+      "description": "Labelled point marker for r3f scenes",
+      "keywords": [
+        "point",
+        "probe",
+        "marker",
+        "label",
+        "three"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/ThreeDecorations.md",
+      "demo": "apps/demo/examples/ThreeDecorations.jsx",
+      "test": "packages/ui/src/components/ThreeDecorations.test.jsx"
+    },
+    {
+      "name": "FaceLabel",
+      "category": "3d",
+      "description": "Billboarded text label for r3f scenes",
+      "keywords": [
+        "label",
+        "text",
+        "patch",
+        "billboard",
+        "three"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/ThreeDecorations.md",
+      "demo": "apps/demo/examples/ThreeDecorations.jsx",
+      "test": "packages/ui/src/components/ThreeDecorations.test.jsx"
+    },
+    {
+      "name": "AxisTriad",
+      "category": "3d",
+      "description": "XYZ axis arrows for y-up or z-up r3f scenes",
+      "keywords": [
+        "axes",
+        "triad",
+        "orientation",
+        "three",
+        "3d"
+      ],
+      "import": "@alpha/ui",
+      "status": "stable",
+      "docs": "docs/components/ThreeDecorations.md",
+      "demo": "apps/demo/examples/ThreeDecorations.jsx",
+      "test": "packages/ui/src/components/ThreeDecorations.test.jsx"
     }
   ]
 }
