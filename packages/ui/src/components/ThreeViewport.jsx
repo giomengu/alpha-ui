@@ -1,6 +1,7 @@
 import React from "react";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
+import { AxisTriad } from "./ThreeDecorations";
 
 const ThreeViewport = ({
   children,
@@ -10,8 +11,10 @@ const ThreeViewport = ({
   gridSize = 10,
   gridDivisions = 20,
   gridColors = ["#334155", "#1f2937"],
+  gridPosition = [0, -0.5, 0],
   showAxes = false,
   axesSize = 1.5,
+  coordinateSystem = "yUp",
   orbitProps,
   canvasProps,
   ambientLight = 0.6,
@@ -21,9 +24,9 @@ const ThreeViewport = ({
     <div style={{ width: "100%", height }}>
       <Canvas shadows camera={camera} {...canvasProps}>
         {showGrid && (
-          <gridHelper args={[gridSize, gridDivisions, gridColors[0], gridColors[1]]} position={[0, -0.5, 0]} />
+          <gridHelper args={[gridSize, gridDivisions, gridColors[0], gridColors[1]]} position={gridPosition} />
         )}
-        {showAxes && <axesHelper args={[axesSize]} />}
+        {showAxes && <AxisTriad size={axesSize} coordinateSystem={coordinateSystem} />}
         {ambientLight != null && <ambientLight intensity={ambientLight} />}
         {directionalLight && (
           <directionalLight

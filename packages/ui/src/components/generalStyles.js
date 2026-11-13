@@ -679,6 +679,25 @@ export const StandardSelect = styled.select`
   color: var(--color-text);
   outline: none;
   cursor: pointer;
+
+  /* The closed select box above picks up the theme fine, but browsers render the popup
+     option list with its own defaults unless option is styled explicitly - without this it
+     falls back to the OS/browser default (unreadable dark-blue-on-black against this app's
+     dark theme in some environments). option:checked covers the currently-selected row
+     specifically, since some engines (Chromium included, on some platforms) resolve its color
+     independently of the plain option rule above. Note: the row the mouse/keyboard is
+     currently hovering inside an open native select popup is drawn with the OS's own
+     highlight color in most browsers and cannot be restyled from CSS at all - a long-standing
+     browser limitation, not something fixable here. If that's still unreadable, the real fix is
+     replacing the native select with a custom-rendered dropdown component. */
+  option {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
+  option:checked {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
 `;
 
 export const StandardMultiSelect = styled.select.attrs({ multiple: true })`
@@ -689,6 +708,15 @@ export const StandardMultiSelect = styled.select.attrs({ multiple: true })`
   color: var(--color-text);
   outline: none;
   cursor: pointer;
+
+  option {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
+  option:checked {
+    background: var(--color-surface);
+    color: var(--color-text);
+  }
 `;
 
 export const StandardTextInput = styled.input.attrs({ type: "text" })`

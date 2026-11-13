@@ -63,7 +63,7 @@ describe("alpha-ui components", () => {
       <div>
         <PrimaryButton>Run</PrimaryButton>
         <PillTabButton $active>Tab</PillTabButton>
-        <FileBrowser fileTree={tree} />
+        <FileBrowser fileTree={tree} defaultExpanded />
       </div>
     );
 

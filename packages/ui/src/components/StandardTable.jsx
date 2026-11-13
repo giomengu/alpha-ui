@@ -40,6 +40,8 @@ const DataCell = styled.td`
   background-color: transparent;
 `;
 
+const CompactDataCell = (props) => <DataCell {...props} $compact />;
+
 const Row = styled.tr`
   background-color: ${(props) => {
     if (!props.$striped) return props.$rowBg;
@@ -181,6 +183,11 @@ const StandardTable = ({
     );
   }, [filterValue, keysToFilter, sortedData]);
 
+  // Keep the component type stable across row-data updates. Defining this
+  // wrapper inside map() remounted interactive cell contents on every render,
+  // which made controlled inputs lose focus after each keystroke.
+  const Cell = compact ? CompactDataCell : DataCell;
+
   return (
     <TableWrapper>
       {filterable && (
@@ -228,7 +235,6 @@ const StandardTable = ({
         )}
         <tbody>
           {filteredData.map((row, index) => {
-            const Cell = (props) => <DataCell {...props} $compact={compact} />;
             const content = renderRow(row, Cell);
             if (React.isValidElement(content) && content.type === "tr") {
               const mergedStyle = {
