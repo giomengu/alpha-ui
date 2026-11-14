@@ -75,22 +75,26 @@ export const PillTabButton = styled.button`
   font-size: 13px;
 `;
 
+// $tone: "success" | "warning" | "danger" | "info" (default: neutral). $status "Running"/"Queued" is the
+// older form of success/info and still works.
+const pillTone = (props) => props.$tone || (props.$status === "Running" ? "success" : props.$status === "Queued" ? "info" : null);
+const PILL_COLORS = {
+  success: ["var(--color-success-bg, rgba(54, 182, 106, 0.16))", "var(--color-success)"],
+  warning: ["var(--color-warning-bg, rgba(245, 165, 36, 0.16))", "var(--color-warning)"],
+  danger: ["var(--color-danger-bg, rgba(217, 92, 92, 0.16))", "var(--color-danger)"],
+  info: ["var(--color-info-bg, rgba(76, 135, 175, 0.16))", "var(--color-info)"],
+};
+
 export const StatusPill = styled.span`
+  display: inline-block;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.2px;
   padding: 4px 8px;
   border-radius: 999px;
-  background: ${(props) => {
-    if (props.$status === "Running") return "var(--color-success-bg)";
-    if (props.$status === "Queued") return "var(--color-info-bg)";
-    return "var(--color-panel)";
-  }};
-  color: ${(props) => {
-    if (props.$status === "Running") return "var(--color-success)";
-    if (props.$status === "Queued") return "var(--color-info)";
-    return "var(--color-text-muted)";
-  }};
+  white-space: nowrap;
+  background: ${(props) => PILL_COLORS[pillTone(props)]?.[0] || "var(--color-panel)"};
+  color: ${(props) => PILL_COLORS[pillTone(props)]?.[1] || "var(--color-text-muted)"};
 `;
 
 export const SurfacePanel = styled.div`
